@@ -1,0 +1,5 @@
+AI & Web Endpoint Audit Report
+FOUND (200): http://scanme.nmap.org/index.html
+Not found: http://scanme.nmap.org/v1/models
+Not found: http://scanme.nmap.org/api/chat
+Not found: http://scanme.nmap.org/docs
