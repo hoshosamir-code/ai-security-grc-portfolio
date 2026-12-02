@@ -1,0 +1,6 @@
+WEEK 2 DAY 1: AI GATEWAY LOG AUDIT
+==================================
+Unauthorized API Key Attempts (401): 2
+Blocked Prompt Injections (403): 2
+Rate Limit Violations (429): 1
+ALERT: Active prompt injection attempts detected!

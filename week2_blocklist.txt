@@ -1,0 +1,4 @@
+WEEK 2 DAY 3: AUTOMATED FIREWALL BLOCKLIST
+==========================================
+DENY IN FROM 45.33.32.156 # Blocked (2 violations)
+DENY IN FROM 185.220.101.4 # Blocked (2 violations)

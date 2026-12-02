@@ -1,0 +1,6 @@
+WEEK 2 DAY 5: AI GATEWAY AVAILABILITY & SECURITY HEALTH CHECK
+=============================================================
+HEALTHY (200): http://scanme.nmap.org/index.html is online
+HEALTHY (200): https://httpbin.org/status/200 is online
+PROTECTED (403): https://httpbin.org/status/403 blocked unauthorized access
+DEGRADED (503): https://httpbin.org/status/503 returned service error

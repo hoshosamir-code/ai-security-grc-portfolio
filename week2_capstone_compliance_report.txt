@@ -1,0 +1,9 @@
+WEEK 2 CAPSTONE: EXECUTIVE AI SECURITY & GRC COMPLIANCE REPORT
+==============================================================
+Generated At: 2026-12-02 19:30:11
+Unauthorized API Attempts (401): 2
+Prompt Injection Attempts (403): 2
+Rate Limit Violations (429): 1
+Secrets Hygiene (.gitignore): PASS
+Calculated Risk Score: 43
+Overall GRC Posture: HIGH RISK - Immediate Remediation Required
