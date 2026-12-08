@@ -1,0 +1,4 @@
+WEEK 3 DAY 2: AI WEB SESSION & COOKIE SECURITY AUDIT
+====================================================
+FAIL: https://httpbin.org/cookies/set?ai_session=token99 is missing cookie flags: HttpOnly, SameSite
+PASS: https://github.com enforces HttpOnly, Secure, and SameSite flags.

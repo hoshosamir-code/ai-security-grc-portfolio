@@ -1,0 +1,12 @@
+WEEK 3 CAPSTONE: AI NETWORK & WEB PERIMETER SECURITY AUDIT
+==========================================================
+Audit Timestamp: 2026-12-08 18:13:35
+
+[PASS] TLS Encryption (httpbin.org): Valid certificate (TLSv1.3)
+[PASS] Session Cookies (https://github.com): HttpOnly, Secure, and SameSite enforced
+[PASS] DNS Domain Check (openai.com): Verified official domain
+[FAIL] CORS Policy (https://httpbin.org/get): Permissive policy allows 'https://evil-attacker.com'
+[PASS] Rate Limiting (https://httpbin.org/status/429): Throttled burst with HTTP 429 on request #1
+[FAIL] SSRF Guard (https://169.254.169.254/latest/meta-data/): Blocked insecure or internal/metadata target
+
+Perimeter Compliance Score: 4/6 (66%)

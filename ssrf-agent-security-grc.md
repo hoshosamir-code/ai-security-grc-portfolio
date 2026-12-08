@@ -1,0 +1,5 @@
+# AI Security & GRC Note: SSRF Prevention for AI Agents, RAG Loaders & Webhooks
+
+- Server-Side Request Forgery Risk (OWASP API7 & OWASP LLM Excessive Agency): When AI agents, RAG document fetchers, or webhook integrations accept arbitrary URLs without validation, attackers can force the server to query internal admin services (`localhost`), private networks (`10.0.0.0/8`, `192.168.0.0/16`), or cloud instance metadata (`169.254.169.254`) to steal IAM credentials.
+- Preventive Controls (NIST AI RMF - Manage & ISO/IEC 27001 A.8.20): Enforce HTTPS-only URL schemes, block loopback, link-local, and RFC 1918 private IP ranges prior to outbound requests, and restrict agent outbound traffic through an egress proxy allowlist.
+- Audit Evidence: Automated URL guardrail unit tests demonstrate that AI tool-calling interfaces reject internal network targets before deployment.

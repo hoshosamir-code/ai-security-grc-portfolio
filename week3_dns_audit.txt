@@ -1,0 +1,7 @@
+WEEK 3 DAY 3: DNS & AI PHISHING DOMAIN AUDIT
+============================================
+PASS (Verified Official Domain): openai.com
+WARNING (Unregistered Lookalike impersonating openai): 0penai-login.com
+WARNING (Unregistered Lookalike impersonating anthropic): anthr0pic-api.com
+INFO (Unrelated Domain): g1thub-security.com
+INFO (Unrelated Domain): example.com

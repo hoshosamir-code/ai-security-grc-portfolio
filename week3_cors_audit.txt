@@ -1,0 +1,5 @@
+WEEK 3 DAY 4: AI API CORS POLICY SECURITY AUDIT
+===============================================
+CRITICAL FAIL (Reflects Untrusted Origin + Credentials): https://httpbin.org/get
+PASS (Strict CORS Policy - Untrusted Origin Blocked): https://github.com
+WARNING (Permissive CORS Policy '*'): https://api.github.com

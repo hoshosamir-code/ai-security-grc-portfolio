@@ -1,0 +1,7 @@
+WEEK 3 DAY 6: AI WEBHOOK & RAG URL SSRF SECURITY AUDIT
+======================================================
+PASS (Safe External HTTPS Endpoint): https://api.openai.com/v1/models
+CRITICAL BLOCK (SSRF Internal/Metadata Target '169.254.169.254'): https://169.254.169.254/latest/meta-data/
+CRITICAL BLOCK (SSRF Internal/Metadata Target 'localhost'): https://localhost:11434/api/tags
+BLOCKED (Insecure Scheme 'http' - HTTPS Required): http://hooks.partner-app.com/notify
+CRITICAL BLOCK (SSRF Internal/Metadata Target '192.168.1.1'): https://192.168.1.1/admin

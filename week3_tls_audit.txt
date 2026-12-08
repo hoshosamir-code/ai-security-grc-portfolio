@@ -1,0 +1,6 @@
+WEEK 3 DAY 1: AI ENDPOINT TCP & TLS SECURITY AUDIT
+==================================================
+PASS (TLSv1.3): httpbin.org has a valid TLS certificate.
+FAIL (Invalid or Expired Certificate): expired.badssl.com
+FAIL (TCP Handshake / Port 443 Closed): scanme.nmap.org
+PASS (TLSv1.3): api.openai.com has a valid TLS certificate.

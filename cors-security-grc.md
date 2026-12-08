@@ -1,0 +1,5 @@
+# AI Security & GRC Note: CORS Policy Governance & Cross-Origin Data Protection
+
+- Cross-Origin Data Exposure Risk (OWASP API Security & LLM Sensitive Data Disclosure): Overly permissive CORS policies—such as blindly reflecting untrusted `Origin` headers with `Access-Control-Allow-Credentials: true`—allow malicious third-party websites to read authenticated AI chat completions, RAG context, and user tokens.
+- Technical Control Standard (OWASP ASVS V14.5 & ISO/IEC 27001 A.8.20): Production AI gateways must validate incoming `Origin` headers against an explicit allowlist of trusted frontend domains and never combine wildcard (`*`) or unvalidated origins with credentialed requests.
+- Audit Evidence: Automated cross-origin probes verify that AI endpoints reject unauthorized browser origins prior to release.

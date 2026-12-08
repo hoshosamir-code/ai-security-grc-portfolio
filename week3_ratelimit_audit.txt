@@ -1,0 +1,4 @@
+WEEK 3 DAY 5: AI API RATE-LIMITING & BURST PROTECTION AUDIT
+===========================================================
+PASS (Throttled with HTTP 429 on request #1): https://httpbin.org/status/429
+FAIL (No Rate Limit - Allowed all 3 burst requests): https://httpbin.org/get
