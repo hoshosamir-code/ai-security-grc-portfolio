@@ -1,0 +1,5 @@
+# AI Security & GRC Note: Policy-as-Code & Automated NIST AI RMF Release Gates
+
+- Continuous Governance (NIST AI RMF - Govern, Map, Measure, Manage & ISO/IEC 42001): Static compliance reviews quickly fall out of date as AI prompts, models, and plugins evolve; encoding governance requirements as automated policy-as-code ensures every release is verified before reaching production.
+- Fail-Closed Release Gating: Requiring 100% compliance across high-risk controls—such as assigned system ownership, human oversight, completed red-teaming, PII DLP filtering, output guardrails, and immutable audit logging—prevents unvetted AI deployments.
+- Audit Readiness: Storing version-controlled AI system manifests alongside automated compliance gate reports creates tamper-evident audit trails for regulators and enterprise customers.

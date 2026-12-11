@@ -1,0 +1,10 @@
+{
+  "system_name": "Enterprise-HR-Assistant-v2",
+  "risk_tier": "High",
+  "owner_assigned": true,
+  "human_in_the_loop": true,
+  "pii_dlp_enabled": true,
+  "output_guard_enabled": true,
+  "redteam_passed": true,
+  "audit_logging_enabled": true
+}

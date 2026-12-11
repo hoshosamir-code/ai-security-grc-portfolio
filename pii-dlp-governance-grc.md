@@ -1,0 +1,5 @@
+# AI Security & GRC Note: Sensitive Information Disclosure & Prompt DLP
+
+- Privacy & Confidentiality Risk (OWASP Top 10 for LLMs - Sensitive Information Disclosure): Submitting Personally Identifiable Information (PII), regulated national IDs, or API secrets inside LLM prompts risks unauthorized third-party data retention, cross-user training leakage, and regulatory violations under GDPR and ISO/IEC 27701.
+- Preventive Technical Control (NIST AI RMF - Map & Manage): Deploy automated regex/NER Data Loss Prevention (DLP) middleware to detect and redact sensitive patterns before prompts are transmitted to external inference APIs.
+- Audit Evidence: Logging redaction events (recording which data categories were masked without storing the raw sensitive values) provides verifiable privacy compliance evidence.

@@ -1,0 +1,5 @@
+# AI Security & GRC Note: AI Model Supply-Chain & Serialization Governance
+
+- Third-Party & Serialization Risk (OWASP Top 10 for LLMs - LLM03 Supply Chain): Loading untrusted model artifacts serialized with Python `pickle` (`.pkl`, `.pt`, `.bin`) exposes AI infrastructure to arbitrary remote code execution, while unverified public repositories risk poisoned or backdoored model weights.
+- Preventive Controls (NIST AI RMF - Map & Manage & SLSA Framework): Mandate memory-safe serialization formats (`.safetensors`), restrict model ingestion to vetted internal or signed registries, maintain an AI Bill of Materials (AI-BOM), and enforce SHA-256 checksum verification prior to model loading.
+- Audit Evidence: Automated pre-deployment artifact scan logs provide verifiable supply-chain provenance evidence for ISO/IEC 42001 and SOC 2 compliance.

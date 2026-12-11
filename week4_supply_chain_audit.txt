@@ -1,0 +1,6 @@
+WEEK 4 DAY 5: AI MODEL SUPPLY-CHAIN & SERIALIZATION AUDIT
+=========================================================
+PASS [Verified SafeTensors + SHA-256 Match]: enterprise-embedder-v1 (cc305379d72f...)
+CRITICAL FAIL [Unsafe Pickle Format 'sentiment_weights.pkl' - RCE Risk]: community-sentiment-bot
+FAIL [Untrusted Source 'unknown-public-mirror']: hr-resume-ranker
+CRITICAL FAIL [SHA-256 Checksum Mismatch - Tampered Weights]: finance-summarizer-v2

@@ -30,4 +30,14 @@ Python network and application-layer security auditors mapped to NIST AI RMF, OW
 - `cors_auditor.py` & `cors-security-grc.md`: Cross-Origin Resource Sharing (CORS) policy auditor detecting untrusted origin reflection (`week3_cors_audit.txt`).
 - `rate_limit_auditor.py` & `rate-limiting-grc.md`: AI API burst-throttling and HTTP `429` Unbounded Consumption auditor (`week3_ratelimit_audit.txt`).
 - `ssrf_url_guard.py` & `ssrf-agent-security-grc.md`: Webhook and RAG URL validator blocking `localhost`, private LAN, and cloud metadata SSRF targets (`week3_ssrf_audit.txt`).
-- `week3_perimeter_capstone.py`: Unified AI network and web perimeter security auditor generating a compliance scorecard (`week3_capstone_perimeter_report.txt`).
+- `week3_perimeter_capstone.py`: Unified AI network and web perimeter security auditor generating a compliance scorecard (`week3_capstone_perimeter_report.txt`).## Week 4: AI Governance Policy-as-Code, LLM Guardrails & Supply-Chain Security
+
+End-to-end LLM runtime defenses, red-teaming suites, supply-chain scanners, and tamper-evident GRC controls mapped to NIST AI RMF, OWASP Top 10 for LLMs, and ISO/IEC 42001:
+
+- `pii_redactor.py` & `pii-dlp-governance-grc.md`: Regex Data Loss Prevention (DLP) proxy redacting emails, IDs, and API keys from prompts (`week4_pii_redaction_audit.txt`).
+- `output_guard.py` & `output-handling-grc.md`: LLM completion guardrail blocking XSS, shell/SQL injection, and system prompt leaks (`week4_output_guard_audit.txt`).
+- `llm_redteam_harness.py` & `llm-redteaming-grc.md`: Automated adversarial red-team test suite measuring jailbreak, RAG injection, and tool-abuse resilience (`week4_redteam_report.txt`).
+- `nist_rmf_auditor.py`, `ai_system_manifest.json` & `policy-as-code-grc.md`: Automated NIST AI RMF policy-as-code production release gate (`week4_nist_rmf_audit.txt`).
+- `supply_chain_scanner.py` & `supply-chain-security-grc.md`: SafeTensors serialization and SHA-256 weight checksum auditor (`week4_supply_chain_audit.txt`).
+- `audit_log_chain.py` & `tamper-evident-logs-grc.md`: SHA-256 hash-chained AI governance audit log with automated tamper detection (`week4_audit_chain.txt`).
+- `week4_governance_capstone.py`: Unified end-to-end AI governance and runtime guardrail pipeline (`week4_capstone_governance_report.txt`).

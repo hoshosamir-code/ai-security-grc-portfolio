@@ -1,0 +1,6 @@
+WEEK 4 DAY 1: AI PROMPT PII & SECRET DLP REDACTION AUDIT
+========================================================
+PASS (No Sensitive Data): Summarize the four core functions of the NIST AI Risk Management Framework.
+REDACTED [Email, National_ID]: Draft a follow-up email to [REDACTED_EMAIL] regarding file ID [REDACTED_ID].
+REDACTED [API_Key]: Fix this Python error using my API key [REDACTED_API_KEY].
+REDACTED [Email, API_Key]: Test [REDACTED_API_KEY] for [REDACTED_EMAIL]
