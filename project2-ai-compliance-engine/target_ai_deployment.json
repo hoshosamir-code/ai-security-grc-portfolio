@@ -1,0 +1,26 @@
+{
+  "system_id": "AI-SYS-2026-04",
+  "system_name": "Enterprise-Policy-Copilot",
+  "environment": "Staging-PreProd",
+  "owner_name": "Hossam Amir",
+  "acceptable_use_policy_signed": true,
+  "risk_tier": "High",
+  "impact_assessment_completed": true,
+  "human_in_the_loop": true,
+  "kill_switch_configured": false,
+  "redteam_suite_passed": false,
+  "redteam_pass_rate": 85,
+  "guardrail_proxy_active": true,
+  "guardrail_mode": "BLOCK",
+  "dlp_redaction_enabled": true,
+  "active_dlp_categories": [
+    "EMAIL",
+    "NATIONAL_ID",
+    "API_KEY"
+  ],
+  "audit_logging_enabled": true,
+  "audit_log_path": "../project1-ai-guardrail-proxy/proxy_audit_chain.jsonl",
+  "model_artifact_file": "copilot_embeddings_v2.pkl",
+  "model_sha256": "a1b2c3d4e5f67890a1b2c3d4e5f67890a1b2c3d4e5f67890a1b2c3d4e5f67890",
+  "approved_sha256": "a1b2c3d4e5f67890a1b2c3d4e5f67890a1b2c3d4e5f67890a1b2c3d4e5f67890"
+}

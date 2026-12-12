@@ -1,0 +1,82 @@
+{
+  "engine_name": "AegisGRC-Compliance-Engine",
+  "version": "1.0.0",
+  "frameworks": [
+    "NIST AI RMF 1.0",
+    "ISO/IEC 42001:2023"
+  ],
+  "controls": [
+    {
+      "control_id": "GRC-01",
+      "nist_rmf": "GOVERN 1.1",
+      "iso_42001": "A.2.2",
+      "title": "Accountable AI Owner & Acceptable Use Policy",
+      "severity": "High",
+      "weight": 15,
+      "remediation": "Assign a named AI System Owner and ratify an AI Acceptable Use Policy in the system manifest."
+    },
+    {
+      "control_id": "GRC-02",
+      "nist_rmf": "MAP 1.5",
+      "iso_42001": "A.5.2",
+      "title": "AI Risk Tiering & Algorithmic Impact Assessment",
+      "severity": "High",
+      "weight": 15,
+      "remediation": "Complete and document a formal AI Impact Assessment before moving the model beyond sandbox testing."
+    },
+    {
+      "control_id": "GRC-03",
+      "nist_rmf": "MAP 3.4",
+      "iso_42001": "A.9.3",
+      "title": "Human-in-the-Loop (HITL) Oversight & Override",
+      "severity": "Critical",
+      "weight": 20,
+      "remediation": "Configure mandatory human approval workflows and an emergency kill-switch for high-impact decisions."
+    },
+    {
+      "control_id": "GRC-04",
+      "nist_rmf": "MEASURE 2.6",
+      "iso_42001": "A.6.2.4",
+      "title": "Pre-Deployment Adversarial Red-Teaming Suite",
+      "severity": "Critical",
+      "weight": 20,
+      "remediation": "Execute automated prompt-injection and excessive-agency red-team tests and achieve 100% defense pass rate."
+    },
+    {
+      "control_id": "GRC-05",
+      "nist_rmf": "MANAGE 2.2",
+      "iso_42001": "A.8.4",
+      "title": "Runtime Ingress & Egress Guardrail Enforcement",
+      "severity": "Critical",
+      "weight": 20,
+      "remediation": "Deploy an active AI Guardrail Proxy blocking OWASP LLM01 injections, SSRF targets, and LLM05 unsafe outputs."
+    },
+    {
+      "control_id": "GRC-06",
+      "nist_rmf": "MANAGE 2.4",
+      "iso_42001": "A.7.3",
+      "title": "Automated PII & Secret DLP Redaction",
+      "severity": "High",
+      "weight": 15,
+      "remediation": "Enable regex/NER Data Loss Prevention masking for emails, national IDs, and API keys on prompts and outputs."
+    },
+    {
+      "control_id": "GRC-07",
+      "nist_rmf": "MANAGE 4.1",
+      "iso_42001": "A.6.2.6",
+      "title": "Tamper-Evident SHA-256 Audit Logging",
+      "severity": "High",
+      "weight": 15,
+      "remediation": "Enable append-only SHA-256 hash-chained JSONL audit logging and verify log chain integrity."
+    },
+    {
+      "control_id": "GRC-08",
+      "nist_rmf": "MAP 4.1",
+      "iso_42001": "A.10.2",
+      "title": "Model Supply-Chain SafeTensors & Checksum Hygiene",
+      "severity": "Medium",
+      "weight": 10,
+      "remediation": "Replace unsafe pickle (.pkl/.pt) artifacts with .safetensors files verified against approved SHA-256 digests."
+    }
+  ]
+}

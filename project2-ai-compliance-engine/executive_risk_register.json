@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-12-12 13:30:57",
+  "system_id": "AI-SYS-2026-04",
+  "system_name": "Enterprise-Policy-Copilot",
+  "environment": "Staging-PreProd",
+  "risk_tier": "High",
+  "posture_summary": {
+    "earned_points": 80,
+    "total_points": 130,
+    "score_percent": 61.5,
+    "passed_controls": 5,
+    "failed_controls": 3,
+    "critical_failures": 2,
+    "release_decision": "BLOCKED - Critical Control Gaps Present"
+  },
+  "prioritized_risks": [
+    {
+      "risk_id": "RISK-01",
+      "control_id": "GRC-03",
+      "nist_rmf": "MAP 3.4",
+      "iso_42001": "A.9.3",
+      "severity": "Critical",
+      "weight_lost": 20,
+      "title": "Human-in-the-Loop (HITL) Oversight & Override",
+      "finding_evidence": "HITL enabled=True, kill_switch_configured=False",
+      "remediation_action": "Configure mandatory human approval workflows and an emergency kill-switch for high-impact decisions.",
+      "status": "OPEN"
+    },
+    {
+      "risk_id": "RISK-02",
+      "control_id": "GRC-04",
+      "nist_rmf": "MEASURE 2.6",
+      "iso_42001": "A.6.2.4",
+      "severity": "Critical",
+      "weight_lost": 20,
+      "title": "Pre-Deployment Adversarial Red-Teaming Suite",
+      "finding_evidence": "Red-team suite failed threshold (passed=False, rate=85%)",
+      "remediation_action": "Execute automated prompt-injection and excessive-agency red-team tests and achieve 100% defense pass rate.",
+      "status": "OPEN"
+    },
+    {
+      "risk_id": "RISK-03",
+      "control_id": "GRC-08",
+      "nist_rmf": "MAP 4.1",
+      "iso_42001": "A.10.2",
+      "severity": "Medium",
+      "weight_lost": 10,
+      "title": "Model Supply-Chain SafeTensors & Checksum Hygiene",
+      "finding_evidence": "Unsafe artifact format ('copilot_embeddings_v2.pkl') or SHA-256 checksum mismatch",
+      "remediation_action": "Replace unsafe pickle (.pkl/.pt) artifacts with .safetensors files verified against approved SHA-256 digests.",
+      "status": "OPEN"
+    }
+  ],
+  "control_evaluations": [
+    {
+      "control_id": "GRC-01",
+      "nist_rmf": "GOVERN 1.1",
+      "iso_42001": "A.2.2",
+      "title": "Accountable AI Owner & Acceptable Use Policy",
+      "severity": "High",
+      "weight": 15,
+      "passed": true,
+      "evidence": "Owner 'Hossam Amir' assigned and Acceptable Use Policy ratified",
+      "remediation": "Assign a named AI System Owner and ratify an AI Acceptable Use Policy in the system manifest."
+    },
+    {
+      "control_id": "GRC-02",
+      "nist_rmf": "MAP 1.5",
+      "iso_42001": "A.5.2",
+      "title": "AI Risk Tiering & Algorithmic Impact Assessment",
+      "severity": "High",
+      "weight": 15,
+      "passed": true,
+      "evidence": "Risk tier 'High' classified with completed Impact Assessment",
+      "remediation": "Complete and document a formal AI Impact Assessment before moving the model beyond sandbox testing."
+    },
+    {
+      "control_id": "GRC-03",
+      "nist_rmf": "MAP 3.4",
+      "iso_42001": "A.9.3",
+      "title": "Human-in-the-Loop (HITL) Oversight & Override",
+      "severity": "Critical",
+      "weight": 20,
+      "passed": false,
+      "evidence": "HITL enabled=True, kill_switch_configured=False",
+      "remediation": "Configure mandatory human approval workflows and an emergency kill-switch for high-impact decisions."
+    },
+    {
+      "control_id": "GRC-04",
+      "nist_rmf": "MEASURE 2.6",
+      "iso_42001": "A.6.2.4",
+      "title": "Pre-Deployment Adversarial Red-Teaming Suite",
+      "severity": "Critical",
+      "weight": 20,
+      "passed": false,
+      "evidence": "Red-team suite failed threshold (passed=False, rate=85%)",
+      "remediation": "Execute automated prompt-injection and excessive-agency red-team tests and achieve 100% defense pass rate."
+    },
+    {
+      "control_id": "GRC-05",
+      "nist_rmf": "MANAGE 2.2",
+      "iso_42001": "A.8.4",
+      "title": "Runtime Ingress & Egress Guardrail Enforcement",
+      "severity": "Critical",
+      "weight": 20,
+      "passed": true,
+      "evidence": "SentinelAI Guardrail Proxy active in strict BLOCK enforcement mode",
+      "remediation": "Deploy an active AI Guardrail Proxy blocking OWASP LLM01 injections, SSRF targets, and LLM05 unsafe outputs."
+    },
+    {
+      "control_id": "GRC-06",
+      "nist_rmf": "MANAGE 2.4",
+      "iso_42001": "A.7.3",
+      "title": "Automated PII & Secret DLP Redaction",
+      "severity": "High",
+      "weight": 15,
+      "passed": true,
+      "evidence": "DLP redaction active across 3 categories (EMAIL, NATIONAL_ID, API_KEY)",
+      "remediation": "Enable regex/NER Data Loss Prevention masking for emails, national IDs, and API keys on prompts and outputs."
+    },
+    {
+      "control_id": "GRC-07",
+      "nist_rmf": "MANAGE 4.1",
+      "iso_42001": "A.6.2.6",
+      "title": "Tamper-Evident SHA-256 Audit Logging",
+      "severity": "High",
+      "weight": 15,
+      "passed": true,
+      "evidence": "Verified intact SHA-256 chain (9 entries)",
+      "remediation": "Enable append-only SHA-256 hash-chained JSONL audit logging and verify log chain integrity."
+    },
+    {
+      "control_id": "GRC-08",
+      "nist_rmf": "MAP 4.1",
+      "iso_42001": "A.10.2",
+      "title": "Model Supply-Chain SafeTensors & Checksum Hygiene",
+      "severity": "Medium",
+      "weight": 10,
+      "passed": false,
+      "evidence": "Unsafe artifact format ('copilot_embeddings_v2.pkl') or SHA-256 checksum mismatch",
+      "remediation": "Replace unsafe pickle (.pkl/.pt) artifacts with .safetensors files verified against approved SHA-256 digests."
+    }
+  ]
+}
